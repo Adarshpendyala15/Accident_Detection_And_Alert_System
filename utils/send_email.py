@@ -6,10 +6,10 @@ from email.mime.multipart import MIMEMultipart
 from datetime import datetime
 from typing import Optional
 
-RECEIVER_EMAIL = "vishwaksen2006@gmail.com"
+RECEIVER_EMAIL = "adarshpendyala15@gmail.com"
 
 def send_accident_alert(image_path: str, location: str = "CCTV Camera 1", subject: Optional[str] = None) -> bool:
-    sender_email = "tempor4590@gmail.com"
+    sender_email = "pendyalaadarsh05@gmail.com"
     password = "uxjeyyruqautiewp"
     smtp_server = "smtp.gmail.com"
     smtp_port = 587
